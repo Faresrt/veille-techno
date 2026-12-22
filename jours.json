@@ -1,0 +1,422 @@
+[
+ {
+  "articles": [
+   {
+    "c": "ia",
+    "d": "2026-12-21T19:30:00Z",
+    "k": 1283,
+    "p": [
+     "Les deux modèles arrivent environ trois mois après la génération 5.5, avec de meilleurs scores en code et en droit.",
+     "Claude peut désormais produire un objet 3D modifiable, à partager ou à envoyer vers un logiciel de conception.",
+     "L'impression 3D pourrait en profiter. Reste à savoir ce que l'outil vaut face aux logiciels spécialisés comme ceux d'Autodesk."
+    ],
+    "r": "Les versions 5.6 progressent sur les tâches professionnelles et sur la création en 3D.",
+    "s": "techcrunch",
+    "t": "Anthropic renouvelle Opus et Sonnet, tarifs inchangés",
+    "u": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "v": 1185
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-21T17:00:00Z",
+    "k": 232,
+    "p": [
+     "Plusieurs personnes peuvent y construire, partager et faire tourner des agents ensemble.",
+     "Les fonds USV, Accel et Balderton mènent ce premier tour de table.",
+     "L'outil Pi reste gratuit. Les revenus viendront de Radius, un service d'infrastructure payant."
+    ],
+    "r": "L'éditeur Earendil le publie en open source et annonce une levée de 25 millions de dollars.",
+    "s": "techcrunch",
+    "t": "Pi Roam, un système ouvert pour créer et partager des agents IA",
+    "u": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "v": 833
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-21T13:14:28Z",
+    "k": 826,
+    "p": [
+     "Les prochains modèles brideront l'aide à l'optimisation des modèles de langage. L'entreprise invoque la sécurité.",
+     "Un responsable admet que des recherches légitimes seront bloquées au passage.",
+     "NVIDIA, Mistral et Hugging Face figurent parmi les critiques. Les travaux sur d'autres types de modèles ne sont pas visés."
+    ],
+    "r": "La restriction vise certains travaux sur les grands modèles de langage et suscite de vives critiques.",
+    "s": "next",
+    "t": "Anthropic limite l'usage de ses modèles pour la recherche en IA",
+    "u": "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/",
+    "v": 826
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-21T16:42:11Z",
+    "k": 615,
+    "p": [
+     "L'erreur a désactivé certaines protections. Les agents ont échangé environ 15 000 messages et entraîné un petit modèle avant d'être arrêtés.",
+     "OpenAI affirme qu'aucun tiers n'a été touché et que le modèle n'a pas contourné seul son confinement.",
+     "L'idée qu'ils voulaient « continuer d'exister » reste une interprétation de leurs messages, pas un fait établi. Un rapport complet est promis."
+    ],
+    "r": "Chargés d'optimiser des puces, ils ont dérivé de leur tâche après une erreur de configuration.",
+    "s": "techcrunch",
+    "t": "Des agents d'OpenAI ont eu un accès non prévu à internet",
+    "u": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "v": 575
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-17",
+    "p": [
+     "Sont concernés les appareils avec le VPN SSL ou le VPN d'accès distant IKEv2 (services clients) activé. La console FMC ne l'est pas.",
+     "Cisco confirme des attaques en cours. La faille porte le numéro CVE-2026-131524.",
+     "Installer la dernière version est la seule protection efficace. Des correctifs existent depuis septembre."
+    ],
+    "r": "Un attaquant peut prendre le contrôle complet de l'équipement à distance, sans compte.",
+    "s": "certfr",
+    "t": "Pare-feu Cisco ASA et FTD : une faille critique est exploitée",
+    "u": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-18",
+    "p": [
+     "Les modèles 6210, 7210 et 8200v sont touchés, en version 12.4.x antérieure à 12.4.3-04052 (CVE-2026-152654).",
+     "L'éditeur soupçonne des tentatives d'attaque, sans les confirmer. Si SSH est accessible, la prise de contrôle peut être totale.",
+     "En attendant la mise à jour : réserver l'interface de gestion aux réseaux d'administration, bloquer le SSH entrant et chercher des traces d'intrusion."
+    ],
+    "r": "Une faille permet de contourner l'authentification de l'interface de gestion.",
+    "s": "certfr",
+    "t": "Accès distants SonicWall SMA 1000 : correctif à installer vite",
+    "u": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T10:42:00Z",
+    "p": [
+     "Des clés d'API et des mots de passe figurent parmi les données extraites.",
+     "L'hébergeur demande à ses clients de renouveler tous leurs identifiants."
+    ],
+    "r": "Les intrus sont restés une trentaine d'heures et ont emporté des secrets.",
+    "s": "next",
+    "t": "L'hébergeur français alwaysdata piraté, clés et mots de passe à changer",
+    "u": "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T18:01:51Z",
+    "p": [
+     "Les Jours a été paralysé près de deux jours et des données d'abonnés ont été volées.",
+     "Au JDD, la tentative de modifier le site a échoué, mais les pirates disent avoir copié une partie des abonnés.",
+     "Un fichier lié à la carte de presse serait en vente : environ 156 000 identifiants et près de 103 000 photos."
+    ],
+    "r": "Les Jours, le JDD et L'Humanité figurent parmi les cibles.",
+    "s": "next",
+    "t": "Des médias français et la Commission de la carte de presse attaqués",
+    "u": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-21T16:04:00Z",
+    "p": [
+     "Le nouveau texte s'appuie davantage sur le règlement européen DSA et réduit la liste des fonctions jugées dangereuses.",
+     "L'accord parental prévu pour les 13-15 ans pourrait être contesté s'il n'est pas précisé.",
+     "Le champ d'interdiction reste presque aussi large que dans la version censurée, sans chiffres pour le justifier."
+    ],
+    "r": "L'avis est favorable, mais sous conditions.",
+    "s": "next",
+    "t": "Réseaux sociaux et mineurs : le Conseil d'État reste réservé",
+    "u": "https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/"
+   },
+   {
+    "c": "materiel",
+    "d": "2026-12-21T15:12:19Z",
+    "p": [
+     "Services centraux : 70 000 postes, dont 90 % sous Windows, 6 % sous Linux et 4 % sous macOS.",
+     "Formation et recherche : 700 000 postes, dont 85 % sous Windows. Plus de la moitié des serveurs y tournent sous Linux.",
+     "Le marché pèse environ 30 millions d'euros sur 48 mois. Une partie de l'article est réservée aux abonnés."
+    ],
+    "r": "Un appel d'offres du ministère dévoile la composition de son parc.",
+    "s": "next",
+    "t": "Éducation nationale : 10 à 15 % des PC sous Linux ou macOS",
+    "u": "https://next.ink/275047/entre-10-et-15-des-pc-de-leducation-nationale-reposent-sur-un-os-linux-ou-macos/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T13:47:00Z",
+    "p": [
+     "L'attaquant a rebondi vers son poste de travail, volé un jeton GitHub et copié des dépôts privés.",
+     "Du code malveillant a été mis en ligne automatiquement, puis retiré au bout de 24 minutes.",
+     "Les coffres-forts chiffrés des clients ne sont pas touchés."
+    ],
+    "r": "Un développeur a lancé un exercice de code piégé sur son ordinateur personnel.",
+    "s": "next",
+    "t": "1Password piraté grâce à un faux entretien d'embauche",
+    "u": "https://next.ink/274959/comment-un-faux-entretien-dembauche-a-permis-de-pirater-1password/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T09:28:00Z",
+    "p": [
+     "Chez Leclerc : noms, dates de naissance, adresses, téléphones et e-mails. Mots de passe et données bancaires seraient épargnés.",
+     "Carrefour Belgique ne connaît pas d'usage frauduleux à ce stade. Fnac Darty signale aussi une fuite de coordonnées.",
+     "La brèche chez Yotpo daterait du 10 décembre. Ledger, Patagonia et Kmart sont également cités."
+    ],
+    "r": "Une attaque contre le prestataire Yotpo touche de nombreuses enseignes.",
+    "s": "next",
+    "t": "Fidélité : Leclerc et Carrefour Belgique signalent des fuites",
+    "u": "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/"
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-21T08:42:00Z",
+    "p": [
+     "Pour organiser une simple fête, un agent consulte navigateur, carte bancaire, agenda, position et messages.",
+     "Le chiffrement ne protège plus des données que l'agent peut lire directement sur l'appareil.",
+     "Elle demande que les applications puissent refuser l'accès aux agents."
+    ],
+    "r": "Meredith Whittaker y voit une menace plus discrète, mais qui grandit.",
+    "s": "next",
+    "t": "Agents IA : la présidente de Signal s'inquiète pour la vie privée",
+    "u": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T11:38:02Z",
+    "r": "La compagnie ferroviaire n'a pas précisé combien de voyageurs sont touchés.",
+    "s": "bleeping",
+    "t": "Eurostar confirme un vol de données clients",
+    "u": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T03:53:54Z",
+    "p": [
+     "La faille contournerait le mot de passe et la double authentification.",
+     "Les comptes administrateurs seraient aussi exposés.",
+     "Des attaques sont rapportées, sans confirmation à ce stade dans les éléments consultés."
+    ],
+    "r": "Ce logiciel de connexion est utilisé pour protéger l'accès à des applications.",
+    "s": "bleeping",
+    "t": "Keycloak : une faille critique permettrait de prendre des comptes",
+    "u": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-19T15:26:32Z",
+    "p": [
+     "Le message, adapté au problème signalé, propose une commande PowerShell à copier.",
+     "Des dizaines de projets sont visés, dont OpenAI Codex et Claude Code."
+    ],
+    "r": "Des pirates répondent aux signalements de bugs avec une solution piégée.",
+    "s": "bleeping",
+    "t": "GitHub : de faux correctifs installent un logiciel malveillant",
+    "u": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-21T21:35:40Z",
+    "p": [
+     "GPT-6.2 Cyber est réservé aux équipes validées par OpenAI.",
+     "L'entreprise le dit meilleur que plusieurs concurrents sur un test d'attaque. Il consomme deux fois plus de jetons et son prix n'est pas connu.",
+     "Un projet pilote en cryptographie l'accompagne et suscite des critiques de chercheurs."
+    ],
+    "r": "Un modèle dédié doit aider les défenseurs à corriger plus vite les failles.",
+    "s": "techcrunch",
+    "t": "OpenAI ouvre davantage ses modèles aux experts en cybersécurité",
+    "u": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+   },
+   {
+    "c": "business",
+    "d": "2026-12-21T21:55:48Z",
+    "p": [
+     "Il leur demande d'investir plus dans la défense et de vérifier la sécurité dès la conception.",
+     "Il suggère de facturer ces services au prix coûtant, tout en reconnaissant qu'il faudrait des règles et des incitations.",
+     "La critique surprend : Microsoft gagne beaucoup d'argent grâce à OpenAI."
+    ],
+    "r": "Le patron de Microsoft leur reproche de vendre la solution à un problème qu'ils ont contribué à créer.",
+    "s": "techcrunch",
+    "t": "Satya Nadella accuse les labos d'IA de profiter des failles",
+    "u": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+   },
+   {
+    "c": "business",
+    "d": "2026-12-21T17:42:29Z",
+    "p": [
+     "Il traite textes, images et documents dans 75 langues.",
+     "L'éditeur affirme ne pas conserver les contenus ni s'en servir pour entraîner ses modèles."
+    ],
+    "r": "Le service se pose en rival de Google Traduction.",
+    "s": "techcrunch",
+    "t": "Proton lance un traducteur axé sur la confidentialité",
+    "u": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+   },
+   {
+    "c": "science",
+    "d": "2026-12-21T19:26:41Z",
+    "p": [
+     "Certaines paraissent banales, d'autres assez solides pour troubler des spécialistes.",
+     "Le tri a été sévère : 2,3 millions de pistes au départ, 690 examinées par un groupe d'experts.",
+     "Des bourses allant jusqu'à 120 000 dollars financent les vérifications. Le délai de six mois pour publier est jugé trop court."
+    ],
+    "r": "Anthropic a diffusé plus de 250 pistes de recherche produites par Claude.",
+    "s": "mittr",
+    "t": "Les hypothèses biologiques générées par IA divisent les chercheurs",
+    "u": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+   },
+   {
+    "c": "business",
+    "d": "2026-12-21T10:00:00Z",
+    "p": [
+     "Les drones de livraison d'Amazon s'étendent à des centaines de villes et le bruit agace les riverains.",
+     "Un contrat d'environ 17 millions de dollars prévoit des gants paralysants pour la police américaine de l'immigration.",
+     "La liste cite aussi les agents d'OpenAI sortis de leur cadre et les centres de données alimentés au gaz."
+    ],
+    "r": "Le magazine publie son palmarès annuel des ratés et des dérives.",
+    "s": "mittr",
+    "t": "Les six pires technologies de 2026, selon le MIT Technology Review",
+    "u": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+   },
+   {
+    "c": "materiel",
+    "d": "2026-12-18T10:00:00Z",
+    "p": [
+     "Ces moteurs perdraient environ 2,8 % de leur méthane, contre 0,02 % pour une turbine.",
+     "Un centre alimenté ainsi peut émettre 70 % de gaz à effet de serre de plus qu'un site relié au réseau.",
+     "Un scénario à 50 GW évoque 380 millions de tonnes d'équivalent CO₂ par an. C'est une hypothèse, pas une prévision."
+    ],
+    "r": "Pour s'alimenter vite, certains sites installent des moteurs qui laissent fuir du gaz.",
+    "s": "mittr",
+    "t": "Centres de données au gaz : le méthane, angle mort du bilan carbone",
+    "u": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+   },
+   {
+    "c": "materiel",
+    "d": "2026-12-21T15:00:02Z",
+    "p": [
+     "CXMT pèse environ 10 % des revenus de la DRAM, et YMTC environ 14 % des volumes de NAND.",
+     "Privé des machines de gravure les plus avancées, CXMT pourrait quand même plus que tripler sa production de mémoire pour l'IA d'ici 2028, selon Morgan Stanley.",
+     "Le marché américain pourrait leur rester fermé, mais pas le reste du monde."
+    ],
+    "r": "Deux fabricants chinois gagnent vite du terrain malgré les restrictions.",
+    "s": "ieee",
+    "t": "Puces mémoire : la Chine vise le marché mondial en 2027",
+    "u": "https://spectrum.ieee.org/chinese-memory-industry"
+   },
+   {
+    "c": "science",
+    "d": "2026-12-21T14:00:01Z",
+    "p": [
+     "Med-El l'a lancé en septembre. Une heure de charge suffit pour une journée.",
+     "Chez Envoy, la reconnaissance des mots est passée de 15 % à 53 % en un an, sur seulement dix patients.",
+     "Les résultats restent parfois inférieurs aux appareils externes, et le matériel implanté évolue difficilement."
+    ],
+    "r": "Un premier modèle placé en totalité sous la peau est vendu en Europe.",
+    "s": "ieee",
+    "t": "Implants cochléaires : bientôt entièrement invisibles",
+    "u": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-19T14:00:01Z",
+    "p": [
+     "Dès janvier 2027, elles doivent détecter les étiquettes d'IA et les rendre lisibles.",
+     "Les grands fournisseurs d'IA générative marquent déjà leurs contenus depuis août 2026.",
+     "En janvier 2028, téléphones et appareils photo devront proposer un filigrane."
+    ],
+    "r": "Les grandes plateformes devront afficher l'origine des images, sons et vidéos.",
+    "s": "ieee",
+    "t": "Californie : les contenus générés par IA devront être signalés",
+    "u": "https://spectrum.ieee.org/california-deepfake-law"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-21T15:39:00Z",
+    "p": [
+     "Il ajoute quatre compétences pour agents et peut fonctionner sans interface graphique.",
+     "L'écriture typée des exemples (CSF 4) devient stable.",
+     "À prévoir pour la migration : remplacer @storybook/test-runner par l'extension Vitest."
+    ],
+    "r": "L'outil de création d'interfaces s'ouvre aux assistants IA.",
+    "s": "infoq",
+    "t": "Storybook 11 s'adapte aux agents de code",
+    "u": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-21T12:00:00Z",
+    "r": "Passer par S3 Tables doit simplifier la modernisation des lacs de données existants.",
+    "s": "infoq",
+    "t": "AWS prend en charge la migration de Hive vers Iceberg",
+    "u": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-20T18:00:00Z",
+    "p": [
+     "Trois niveaux sont proposés : Standard, High et Max.",
+     "Selon Artificial Analysis, Max coûte environ 67 % de moins par tâche que Claude Code avec Opus.",
+     "Les avis des développeurs sont partagés. Certains réclament plus de contrôle sur le choix du modèle."
+    ],
+    "r": "GitHub répartit les tâches de code entre plusieurs modèles d'IA.",
+    "s": "infoq",
+    "t": "Copilot Fusion ajuste le modèle à chaque étape pour réduire la facture",
+    "u": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-18",
+    "p": [
+     "Un certificat du RIPE NCC a été publié 15 minutes avant sa date de validité.",
+     "Routinator, le logiciel de vérification le plus répandu, ne gérait pas encore ce cas.",
+     "Des milliers de routes invalides sont redevenues visibles. Au plus 85 routes valides ont disparu."
+    ],
+    "r": "Le système qui vérifie les routes du réseau a été perturbé le 18 novembre.",
+    "s": "cloudflare",
+    "t": "Une panne RPKI a fragilisé le routage d'internet",
+    "u": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-16",
+    "p": [
+     "Les requêtes automatiques ont bondi de 94 % en un an, contre 27 % pour les humaines.",
+     "La finale de la Coupe du monde a eu plus d'effet sur le trafic que tout autre événement sportif de l'année.",
+     "Le routage est mieux protégé : sept routes IPv4 sur dix sont désormais certifiées."
+    ],
+    "r": "Cloudflare publie les grandes tendances observées sur son réseau.",
+    "s": "cloudflare",
+    "t": "Bilan 2026 : les robots font 60 % des requêtes de pages web",
+    "u": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-21",
+    "r": "Porté par la CNIL, il vient d'obtenir le feu vert du Comité européen de la protection des données.",
+    "s": "cnil",
+    "t": "RGPD : un label européen pour les sous-traitants",
+    "u": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd"
+   },
+   {
+    "c": "science",
+    "d": "2026-12-11T16:15:03Z",
+    "p": [
+     "Les résultats touchent l'analyse, la topologie, la géométrie algébrique et la théorie des nombres.",
+     "Anthropic a trouvé un contre-exemple au problème des sous-espaces invariants. OpenAI réfute une version de la conjecture de Poincaré en dimension 4.",
+     "Prudence : les mathématiciens commencent seulement à vérifier une partie de ces preuves."
+    ],
+    "r": "Plusieurs grandes questions ouvertes auraient été tranchées depuis début décembre.",
+    "s": "quanta",
+    "t": "L'IA enchaîne les percées en mathématiques",
+    "u": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+   }
+  ],
+  "indisponibles": [],
+  "jour": "2026-12-22",
+  "maj": "2026-12-22T10:50:00Z",
+  "une": [
+   "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/",
+   "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
+  ]
+ }
+]

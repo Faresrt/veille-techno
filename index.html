@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veille techno</title>
+<meta name="claude:search" content="Revue de presse techno quotidienne en français, pour téléphone et ordinateur. Les sujets les plus suivis arrivent en tête ; toucher un article ouvre ses points essentiels, avec un bouton vers l'article complet. Filtres par thème, recherche, articles enregistrés, choix des sources. Style magazine, fond rosé clair, vignettes illustrées par thème. Autres noms : agrégateur d'actualités, lecteur RSS, newsletter tech.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff5f1,#1b1417);--card:light-dark(#fff,#281d22);--ink:light-dark(#241a1e,#f8ebe8);--soft:light-dark(#6a5a60,#c0aab0);--line:light-dark(#efd9d3,#44333a);--red:light-dark(#9a123f,#ff9db8);--btn:light-dark(#9a123f,#ffb3c7);--onbtn:light-dark(#fff,#33101d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip;padding-bottom:88px}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.2;margin:0;text-wrap:pretty}
+p{margin:0}a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.w{max-width:1180px;margin:auto;padding-inline:max(18px,4vw)}
+[hidden]{display:none!important}
+.meta{font-size:14px;color:var(--soft)}
+.pic{display:block;width:100%;height:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 16px;padding-block:20px 16px}
+h1{font-size:27px}
+</style>
+<header class="w"><h1>Veille techno</h1><p id="maj" class="meta" role="status">Chargement…</p></header>
+
+<style>
+#une{display:grid;gap:22px;padding-bottom:30px}
+.tete{display:block;width:100%;text-align:left;border:0;padding:0;background:var(--card);border-radius:18px;overflow:hidden}
+.tete .pic{height:clamp(170px,46vw,330px)}
+.tete span.x{display:block;padding:18px 20px 22px}
+.tete h2{font-size:clamp(27px,6.6vw,42px);line-height:1.12;margin:6px 0 10px}
+.tete span.r{display:block;font-size:17px;max-width:60ch}
+.suite h2{font-size:20px;margin-bottom:4px}
+.votes{color:var(--red);font-weight:600}
+@media(min-width:860px){#une{grid-template-columns:1.45fr 1fr;gap:40px}}
+</style>
+<section id="une" class="w" aria-label="Les plus suivis"></section>
+
+<style>
+.outils{position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--line);padding-block:10px}
+#q{width:100%;height:46px;border:1px solid var(--line);border-radius:23px;background:var(--card);padding:0 18px;font-size:16px}
+#q::placeholder{color:var(--soft)}
+#themes{display:flex;gap:8px;overflow-x:auto;margin-top:8px;padding:3px;scrollbar-width:none}
+#themes button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:var(--card);font-size:15px;font-weight:500}
+#themes button[aria-pressed=true]{background:var(--btn);color:var(--onbtn)}
+@media(min-width:860px){.outils .w{display:grid;grid-template-columns:260px 1fr;gap:16px;align-items:center}#themes{margin:0}}
+</style>
+<div class="outils" id="outils"><div class="w">
+  <input id="q" type="search" placeholder="Rechercher un sujet" aria-label="Rechercher dans la veille" autocomplete="off">
+  <div id="themes" role="group" aria-label="Thèmes"></div>
+</div></div>
+
+<style>
+main{padding-block:14px 40px}
+.jour{font-size:25px;padding-block:20px 6px}
+.liste{display:grid;grid-template-columns:minmax(0,1fr);column-gap:44px}
+.art{display:grid;grid-template-columns:1fr 46px;align-items:start;border-bottom:1px solid var(--line)}
+.lire{display:grid;grid-template-columns:78px 1fr;gap:16px;text-align:left;border:0;background:none;padding:18px 0;width:100%}
+.lire .pic{width:78px;height:78px;border-radius:14px}
+.lire h3{font-size:19px;line-height:1.28;margin-top:3px}
+.lire:hover h3,.tete:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.art.lu h3{color:var(--soft)}
+.garder{width:46px;height:46px;margin-top:14px;border:0;background:none;border-radius:50%;display:grid;place-items:center;color:var(--soft)}
+.garder svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.garder[aria-pressed=true]{color:var(--red)}.garder[aria-pressed=true] svg{fill:currentColor}
+.suite .liste{grid-template-columns:minmax(0,1fr)!important}
+.suite .art:last-child{border:0}
+.vide{background:var(--card);padding:28px 22px;border-radius:18px;margin-top:18px}.vide h2{font-size:22px;margin-bottom:6px}
+@media(min-width:860px){.liste{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main class="w">
+  <section id="v-fil" aria-label="Fil"><div class="vide"><h2>Chargement de la veille</h2><p>Les derniers articles arrivent.</p></div></section>
+  <section id="v-enregistres" aria-label="Enregistrés" hidden></section>
+  <section id="v-sources" aria-label="Sources" hidden>
+    <style>
+    #v-sources>h2{font-size:28px;margin:8px 0 10px}#v-sources>p{max-width:66ch;margin-bottom:12px}
+    .src{display:grid;grid-template-columns:1fr 60px;gap:12px;align-items:center;padding-block:14px;border-bottom:1px solid var(--line)}
+    .src h3{font-size:18px}.src p{font-size:15px;color:var(--soft)}.src .ko{color:var(--red);font-weight:600}
+    .src input{appearance:none;width:52px;height:30px;border-radius:15px;background:var(--soft);position:relative;margin:7px 0;cursor:pointer;justify-self:end}
+    .src input::before{content:"";position:absolute;inset:4px auto auto 4px;width:22px;height:22px;border-radius:50%;background:var(--card);transition:transform .15s}
+    .src input:checked{background:var(--btn)}.src input:checked::before{transform:translateX(22px)}
+    </style>
+    <h2>D'où viennent les articles</h2>
+    <p>Médias spécialisés, organismes publics et équipes techniques reconnues. Désactivez une source pour la retirer de votre fil sur cet appareil.</p>
+    <p><b>Comment l'ordre est choisi.</b> Les sites ne publient pas leur nombre de vues. Le classement s'appuie donc sur les votes et commentaires de Hacker News, un grand forum de professionnels du numérique, surtout anglophone. Une alerte de sécurité officielle peut être remontée même sans votes.</p>
+    <p><b>Résumés.</b> Ils sont rédigés en français par Claude. Ouvrez l'article d'origine avant de vous appuyer sur un détail important.</p>
+    <div class="liste" id="srcs"></div>
+  </section>
+</main>
+
+<style>
+dialog{border:0;padding:0;color:var(--ink);background:var(--card);width:100%;max-width:none;max-height:none;height:100%;margin:0;overflow:hidden}
+dialog::backdrop{background:#1b1417a6}
+dialog[open]{display:grid;grid-template-rows:1fr auto;animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+#corps{overflow-y:auto;overscroll-behavior:contain;padding-bottom:20px}
+#corps .pic{height:170px}
+#corps .t{padding:20px 22px 0;max-width:680px;margin:auto}
+#corps h2{font-size:clamp(26px,6.4vw,34px);line-height:1.16;margin:8px 0 14px}
+#corps .r{font:400 18px/1.6 Literata,Georgia,serif}
+#corps h3{font-size:20px;margin:26px 0 4px}
+#corps ul{margin:0;padding:0;list-style:none}
+#corps li{font:400 18px/1.6 Literata,Georgia,serif;padding:12px 0 12px 26px;position:relative;border-bottom:1px solid var(--line)}
+#corps li:last-child{border:0}
+#corps li::before{content:"";position:absolute;left:2px;top:22px;width:10px;height:10px;border-radius:50%;background:var(--red)}
+.pied{display:flex;gap:10px;align-items:center;padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);background:var(--card)}
+.pied a{flex:1;min-height:50px;display:grid;place-items:center;text-align:center;background:var(--btn);color:var(--onbtn);border-radius:25px;font-weight:600;text-decoration:none;padding:6px 16px;line-height:1.25}
+.pied .garder{margin:0;flex:none;width:50px;height:50px;border:1px solid var(--line)}
+#ferme{position:absolute;top:12px;right:12px;width:46px;height:46px;border:0;border-radius:50%;background:var(--card);display:grid;place-items:center}
+#ferme svg{width:20px;height:20px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+@media(min-width:700px){dialog{width:min(660px,92vw);height:min(840px,90vh);margin:auto;border-radius:20px}#corps .t{padding-inline:36px}.pied{padding-inline:30px}}
+</style>
+<dialog id="fiche" aria-labelledby="f-t">
+  <div id="corps" tabindex="-1"></div>
+  <div class="pied"><button class="garder" id="f-g"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button><a id="f-l" target="_blank" rel="noopener">Lire l'article complet</a></div>
+  <button id="ferme" aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</dialog>
+
+<style>
+nav{position:fixed;z-index:3;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav a{min-height:62px;display:grid;place-content:center;justify-items:center;gap:3px;font-size:14px;font-weight:500;color:var(--soft);text-decoration:none}
+nav a[aria-current]{color:var(--red)}
+nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+nav a[aria-current] svg{stroke-width:2.6}
+@media(min-width:860px){nav{padding-inline:calc(50% - 260px)}}
+</style>
+<nav aria-label="Navigation">
+  <a href="#fil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Fil</a>
+  <a href="#enregistres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg>Enregistrés</a>
+  <a href="#sources"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19a1 1 0 1 0 .1 0M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>Sources</a>
+</nav>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const SRC={
+ next:['Next','Presse indépendante française : numérique, droits, cyber','https://next.ink'],
+ certfr:['CERT-FR','Alertes officielles de cybersécurité de l\'État (ANSSI)','https://cert.cyber.gouv.fr'],
+ cnil:['CNIL','Autorité française de protection des données','https://www.cnil.fr'],
+ bleeping:['BleepingComputer','Référence sur les failles et les cyberattaques','https://www.bleepingcomputer.com'],
+ mittr:['MIT Technology Review','Analyses de fond sur les technologies émergentes','https://www.technologyreview.com'],
+ ieee:['IEEE Spectrum','Magazine de la grande association d\'ingénieurs','https://spectrum.ieee.org'],
+ techcrunch:['TechCrunch','Start-up, produits et annonces des géants','https://techcrunch.com'],
+ infoq:['InfoQ','Architecture logicielle et pratiques de développement','https://www.infoq.com'],
+ cloudflare:['Cloudflare Blog','Mesures et analyses du réseau, vues par un acteur majeur','https://blog.cloudflare.com'],
+ quanta:['Quanta Magazine','Recherche fondamentale, maths et informatique','https://www.quantamagazine.org']};
+const TH={ia:'IA',cyber:'Cybersécurité',dev:'Dev et cloud',materiel:'Matériel et énergie',droit:'Régulation',business:'Entreprises',science:'Science'};
+// Vignettes : fond, puis dessin centré sur 100,100 ; le cadrage « slice » s'adapte au carré comme au bandeau.
+const ART={
+ ia:['#5b3a8c','<circle cx="100" cy="100" r="62" fill="#7d58b5"/><path d="M100 58L64 100L100 142L136 100Z M100 58V142 M64 100H136" fill="none" stroke="#ffd9e2" stroke-width="5" stroke-linejoin="round"/><g fill="#ffb3c7"><circle cx="100" cy="58" r="11"/><circle cx="64" cy="100" r="11"/><circle cx="136" cy="100" r="11"/><circle cx="100" cy="142" r="11"/></g><circle cx="100" cy="100" r="15" fill="#fff"/>'],
+ cyber:['#9a123f','<path d="M100 34l56 20v42c0 36-24 58-56 72-32-14-56-36-56-72V54z" fill="#c4315f"/><path d="M100 34l56 20v42c0 36-24 58-56 72z" fill="#ad1f4c"/><path d="M82 92V78a18 18 0 0 1 36 0v14" fill="none" stroke="#ffe3dc" stroke-width="8"/><rect x="70" y="90" width="60" height="44" rx="8" fill="#ffe3dc"/><circle cx="100" cy="108" r="7" fill="#9a123f"/><path d="M97 110h6v13h-6z" fill="#9a123f"/>'],
+ dev:['#0d5f6b','<rect x="38" y="48" width="124" height="104" rx="12" fill="#eafafa"/><path d="M38 72V60a12 12 0 0 1 12-12h100a12 12 0 0 1 12 12v12z" fill="#8fd0d3"/><g fill="none" stroke="#0d5f6b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M80 94L62 111L80 128M120 94L138 111L120 128"/><path d="M107 90L93 132" stroke="#e8553d"/></g>'],
+ materiel:['#d9602f','<g stroke="#ffd2b0" stroke-width="7" stroke-linecap="round"><path d="M78 36V164M100 36V164M122 36V164M36 78H164M36 100H164M36 122H164"/></g><rect x="54" y="54" width="92" height="92" rx="10" fill="#4a2015"/><rect x="72" y="72" width="56" height="56" rx="5" fill="#ffb27d"/><path d="M104 78L86 104H99L95 123L115 96H102Z" fill="#4a2015"/>'],
+ droit:['#274a86','<path d="M96 48h8v96h-8z" fill="#ffe3dc"/><path d="M66 144h68v10H66z" fill="#ffe3dc"/><path d="M52 62h96" stroke="#ffe3dc" stroke-width="7" stroke-linecap="round"/><path d="M56 64L36 108M56 64L76 108M144 64L124 108M144 64L164 108" stroke="#a9c2ee" stroke-width="3"/><path d="M32 108h48a24 20 0 0 1-48 0zM120 108h48a24 20 0 0 1-48 0z" fill="#f2a65a"/><circle cx="100" cy="46" r="9" fill="#f2a65a"/>'],
+ business:['#8a5a12','<circle cx="146" cy="58" r="20" fill="#ffd873"/><rect x="40" y="104" width="28" height="50" fill="#f7c65b"/><rect x="76" y="84" width="28" height="70" fill="#ffe3a8"/><rect x="112" y="100" width="28" height="54" fill="#f7c65b"/><path d="M30 154h140" stroke="#fff3d6" stroke-width="6" stroke-linecap="round"/><path d="M42 84L88 58L122 78L160 46" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>'],
+ science:['#1f3f5c','<g fill="none" stroke="#8fc3e8" stroke-width="5"><ellipse cx="100" cy="100" rx="66" ry="25"/><ellipse cx="100" cy="100" rx="66" ry="25" transform="rotate(60 100 100)"/><ellipse cx="100" cy="100" rx="66" ry="25" transform="rotate(120 100 100)"/></g><circle cx="100" cy="100" r="15" fill="#ff9d7a"/><g fill="#fff"><circle cx="166" cy="100" r="7"/><circle cx="67" cy="157" r="7"/><circle cx="67" cy="43" r="7"/></g>']};
+const pic=(c,large)=>{const[f,d]=ART[c]||ART.ia;return `<svg class="pic" viewBox="${large?'-160 14 520 172':'20 20 160 160'}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="-600" y="-300" width="1400" height="800" fill="${f}"/>${large?`<g opacity=".22"><g transform="translate(-190 -10) scale(1.15)">${d}</g><g transform="translate(160 -10) scale(1.15)">${d}</g></g>`:''}${d}</svg>`};
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
+const id=u=>{let a=5381,b=52711;for(const c of u){const n=c.charCodeAt(0);a=a*33^n;b=b*31^n}return 'a'+(a>>>0).toString(36)+(b>>>0).toString(36)};
+const url=u=>/^https:\/\//.test(u)?u:'#fil';
+const date=d=>{if(/^\d{4}-\d\d-\d\d$/.test(d)){const[y,m,j]=d.split('-');return new Date(y,m-1,j)}return new Date(d)};
+const jour=d=>{const n=new Date(),a=new Date(n.getFullYear(),n.getMonth(),n.getDate()),b=new Date(d.getFullYear(),d.getMonth(),d.getDate()),k=Math.round((a-b)/864e5);
+ if(k===0)return"Aujourd'hui";if(k===1)return'Hier';const s=d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});return s[0].toUpperCase()+s.slice(1)};
+const heure=d=>d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+const nb=n=>Number(n||0).toLocaleString('fr-FR');
+const votes=a=>Number(a.v)>0?`<span class="votes">${nb(a.v)} votes</span>`:'';
+const src=a=>SRC[a.s]?.[0]||a.s,th=a=>TH[a.c]||a.c;
+
+let jours=null,arts=[],theme='tout',vueActive='fil',lus=new Set(ls('vt-lus')||[]),off=new Set(ls('vt-off')||[]),gardes=new Map((ls('vt-gardes')||[]).map(a=>[a.id,a])),perso=null,erreur='';
+
+const mp='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg>';
+const ligne=a=>`<article class="art${lus.has(a.id)?' lu':''}" data-id="${esc(a.id)}"><button class="lire">${pic(a.c)}<span><span class="meta">${esc(src(a))}${votes(a)?' · '+votes(a):' · '+esc(th(a))}</span><h3>${esc(a.t)}</h3></span></button><button class="garder" data-g="${esc(a.id)}" aria-pressed="${gardes.has(a.id)}" aria-label="Enregistrer : ${esc(a.t)}">${mp}</button></article>`;
+const vide=(t,p)=>`<div class="vide"><h2>${esc(t)}</h2><p>${esc(p)}</p></div>`;
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const trouver=i=>arts.find(a=>a.id===i)||gardes.get(i);
+
+const mots=()=>norm($('q').value).split(/\s+/).filter(Boolean);
+const libre=()=>theme==='tout'&&!mots().length;
+const enUne=()=>(jours?.[0]?.une||[]).map(u=>arts.find(a=>a.u===u)).filter(a=>a&&!off.has(a.s)).slice(0,5);
+function fil(){
+ if(erreur&&!arts.length){$('v-fil').innerHTML=vide('La veille ne se charge pas',erreur);return}
+ if(!jours)return;
+ if(!arts.length){$('v-fil').innerHTML=vide('Pas encore d\'articles','La première collecte apparaîtra ici.');return}
+ const m=mots(),deja=new Set(libre()?enUne().map(a=>a.id):[]);
+ const l=arts.filter(a=>!deja.has(a.id)&&!off.has(a.s)&&(theme==='tout'||a.c===theme)&&m.every(x=>norm([a.t,a.r,...(a.p||[]),src(a)].join(' ')).includes(x)));
+ if(!l.length){$('v-fil').innerHTML=vide('Aucun article trouvé','Essayez un autre mot, un autre thème, ou réactivez une source.');return}
+ const g=new Map();for(const a of l){const k=jour(date(a.d));g.has(k)||g.set(k,[]);g.get(k).push(a)}
+ $('v-fil').innerHTML=[...g].map(([k,v])=>`<h2 class="jour">${esc(k)}</h2><div class="liste">${v.sort((a,b)=>(b.v||0)-(a.v||0)).map(ligne).join('')}</div>`).join('')}
+function themes(){$('themes').innerHTML=[['tout','Tout'],...Object.entries(TH).filter(([k])=>arts.some(a=>a.c===k))].map(([k,n])=>`<button data-t="${k}" aria-pressed="${k===theme}">${n}</button>`).join('')}
+function enreg(){const l=[...gardes.values()].sort((a,b)=>(b.g||0)-(a.g||0));
+ $('v-enregistres').innerHTML='<h2 class="jour">À lire plus tard</h2>'+(l.length?`<div class="liste">${l.map(ligne).join('')}</div>`:vide('Rien d\'enregistré','Touchez le marque-page à côté d\'un article pour le retrouver ici.'))}
+function sources(){const ko=new Set(jours?.[0]?.indisponibles||[]);
+ $('srcs').innerHTML=Object.entries(SRC).map(([k,[n,p,u]])=>`<div class="src"><div><h3><a href="${u}" target="_blank" rel="noopener">${esc(n)}</a></h3><p>${esc(p)}</p>${ko.has(k)?'<p class="ko">Injoignable à la dernière collecte</p>':''}</div><input type="checkbox" id="s-${k}" data-s="${k}" ${off.has(k)?'':'checked'} aria-label="Afficher ${esc(n)}"></div>`).join('')}
+function une(){const j=jours?.[0];if(!j)return;
+ const m=new Date(j.maj),vieux=Date.now()-m>36*36e5;
+ $('maj').textContent=(vieux?'Pas de collecte depuis : ':'Mis à jour ')+jour(m).toLowerCase()+' à '+heure(m);
+ const[a,...r]=enUne();
+ $('une').innerHTML=a?`<button class="tete" data-id="${esc(a.id)}">${pic(a.c,1)}<span class="x"><span class="meta">${esc(src(a))} · ${esc(th(a))}${votes(a)?' · '+votes(a):''}</span><h2>${esc(a.t)}</h2><span class="r">${esc(a.r)}</span></span></button>${r.length?`<div class="suite"><h2>À la une aussi</h2><div class="liste">${r.map(ligne).join('')}</div></div>`:''}`:'';
+ montrerUne()}
+const montrerUne=()=>{$('une').hidden=vueActive!=='fil'||!libre()};
+
+const VUES=['fil','enregistres','sources'];let retour=null;
+function ouvrir(i){const a=trouver(i);if(!a)return false;
+ lus.add(i);ls('vt-lus',[...lus].slice(-600));document.querySelectorAll('.art').forEach(x=>x.dataset.id===i&&x.classList.add('lu'));
+ const d=date(a.d);
+ $('corps').innerHTML=`${pic(a.c,1)}<div class="t"><p class="meta">${esc(src(a))} · ${esc(th(a))} · ${esc(jour(d))}${a.d.length>10?' à '+heure(d):''}</p><h2 id="f-t">${esc(a.t)}</h2><p class="r">${esc(a.r)}</p>${a.p?.length?`<h3>Les points essentiels</h3><ul>${a.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="meta" style="margin-top:16px">Résumé court : la source ne donnait pas plus de détails lors de la collecte.</p>'}${Number(a.v)>0?`<p class="meta" style="margin-top:14px">${votes(a)} et ${nb(a.k)} commentaires sur ce sujet dans Hacker News au moment de la collecte.</p>`:''}</div>`;
+ $('f-l').href=url(a.u);$('f-l').textContent='Lire l\'article sur '+src(a).replace('-','\u2011');
+ $('f-g').dataset.g=i;$('f-g').setAttribute('aria-pressed',gardes.has(i));$('f-g').setAttribute('aria-label','Enregistrer cet article');
+ if(!$('fiche').open)$('fiche').showModal();$('corps').scrollTop=0;$('corps').focus({preventScroll:true});return true}
+function vue(){const h=location.hash.slice(1);
+ if(h.startsWith('lire-')){if(ouvrir(h.slice(5)))return}
+ else if($('fiche').open)$('fiche').close();
+ const v=VUES.includes(h)?h:'fil',change=v!==vueActive;vueActive=v;
+ for(const x of VUES)$('v-'+x).hidden=x!==v;$('outils').hidden=v!=='fil';montrerUne();
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(change){if(v==='enregistres')enreg();if(v==='fil'){une();fil()}scrollTo(0,0)}}
+addEventListener('hashchange',vue);
+const fermer=()=>{if(retour){retour=null;history.back()}else location.hash=vueActive;if($('fiche').open)$('fiche').close()};
+$('ferme').onclick=fermer;
+$('fiche').addEventListener('cancel',e=>{e.preventDefault();fermer()});
+$('fiche').addEventListener('click',e=>{if(e.target===$('fiche'))fermer()});
+
+$('q').addEventListener('input',()=>{montrerUne();fil()});
+$('themes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;theme=b.dataset.t;
+ $('themes').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));montrerUne();fil();b.scrollIntoView({inline:'center',block:'nearest'});
+ if(theme!=='tout')scrollTo(0,$('outils').offsetTop)});
+$('srcs').addEventListener('change',e=>{const k=e.target.dataset.s;e.target.checked?off.delete(k):off.add(k);ls('vt-off',[...off])});
+const etats=()=>document.querySelectorAll('.garder[data-g]').forEach(b=>b.setAttribute('aria-pressed',gardes.has(b.dataset.g)));
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('.garder');
+ if(!b){const x=e.target.closest('.lire,.tete');if(x){retour=1;location.hash='lire-'+x.closest('[data-id]').dataset.id}return}
+ const i=b.dataset.g,a=trouver(i);if(!a)return;
+ const on=!gardes.has(i);b.disabled=true;
+ on?gardes.set(i,{...a,g:Date.now()}):gardes.delete(i);etats();ls('vt-gardes',[...gardes.values()]);
+ try{if(perso)on?await perso.doc(i).set(gardes.get(i)):await perso.doc(i).delete()}catch{}
+ b.disabled=false;if(vueActive==='enregistres'&&$('fiche').open)enreg()});
+addEventListener('claude:export',e=>e.detail.setRows('#v-fil',arts.map(a=>({Date:a.d,Titre:a.t,Résumé:a.r,'Points essentiels':(a.p||[]).join(' | '),Source:src(a),Thème:th(a),Votes:String(a.v||''),Lien:a.u,Enregistré:gardes.has(a.id)?'oui':'non'}))));
+
+function recevoir(docs){erreur='';jours=docs;const vus=new Map();
+ for(const j of docs)for(const a of j.articles||[])if(a?.u&&a.d&&!isNaN(date(String(a.d)))&&!vus.has(a.u))vus.set(a.u,{...a,d:String(a.d),p:Array.isArray(a.p)?a.p:[],id:id(a.u)});
+ arts=[...vus.values()].sort((a,b)=>date(b.d)-date(a.d));
+ if(!docs.length)$('maj').textContent='En attente de la première collecte';
+ themes();une();fil();sources();if(location.hash.startsWith('#lire-')&&!$('fiche').open)vue()}
+function echec(m){if(jours)return;erreur=m;$('maj').textContent='Hors ligne';fil()}
+
+const demarrer=h=>{if(h?.q)$('q').value=h.q;if(h?.theme)theme=h.theme;themes();sources();vue();document.querySelector('nav a[href="#'+vueActive+'"]').setAttribute('aria-current','page')};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({q:$('q').value,theme}));
+hot?.ready?hot.ready(demarrer):demarrer(hot?.data);
+
+// Hors de Claude (GitHub Pages, serveur local) : pas de base de données, on lit la copie jours.json.
+const copie=async()=>{try{const x=await fetch('jours.json');if(!x.ok)throw 0;recevoir(await x.json())}catch{echec('Le fichier jours.json est introuvable. Ouvrez le site avec un serveur web, pas en double-cliquant sur le fichier.')}};
+if(!window.claude)copie();else(async()=>{
+ const t=setTimeout(()=>echec('Vérifiez votre connexion et que vous êtes connecté à Claude, puis rouvrez la page.'),12000);
+ try{
+  const db=await window.claude?.use('db');
+  if(!db){clearTimeout(t);return echec('Ouvrez cette page en étant connecté à votre compte Claude.')}
+  db.collection('jours').orderBy('jour','desc').limit(14).onSnapshot(s=>{
+    if(!s.docs.length&&s.metadata?.fromCache)return;clearTimeout(t);recevoir(s.docs.map(d=>d.data()))},
+   ()=>{clearTimeout(t);echec('La lecture a échoué. Rouvrez la page dans un instant.')});
+  const user=await window.claude.use('user'),uid=user&&await user.id();
+  if(uid){perso=db.collection('data/users/'+uid);
+   perso.onSnapshot(s=>{if(s.metadata?.fromCache)return;
+    gardes=new Map(s.docs.map(d=>[d.id,d.data()]));ls('vt-gardes',[...gardes.values()]);etats();
+    if(vueActive==='enregistres')enreg()},()=>{})}
+ }catch{clearTimeout(t);echec('La lecture a échoué. Rouvrez la page dans un instant.')}
+})();
+}
+</script>
+</body>
+</html>
