@@ -2,6 +2,647 @@
  {
   "articles": [
    {
+    "c": "science",
+    "d": "2026-12-22T20:30:12Z",
+    "k": 1015,
+    "p": [
+     "Le propulseur est revenu se poser sur la tour de lancement au Texas. Le vaisseau a été récupéré le lendemain.",
+     "C'est une étape importante vers une fusée entièrement réutilisable.",
+     "SpaceX n'a pas encore fait revoler un vaisseau Starship. La charge réellement transportable reste inconnue, l'objectif étant de 100 tonnes en orbite basse."
+    ],
+    "r": "C'est une première, obtenue au 16e vol d'essai de la fusée géante.",
+    "s": "techcrunch",
+    "t": "SpaceX récupère Starship et son propulseur lors du même vol",
+    "u": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+    "v": 1677
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-22T15:16:00Z",
+    "k": 183,
+    "p": [
+     "Le texte envoyé au modèle coûte environ sept fois moins cher qu'avec K3.1 Pro. Il peut traiter jusqu'à un million de jetons à la fois.",
+     "Moonshot reconnaît des résultats plus faibles sur les tâches complexes et une tendance à trop en dire.",
+     "La taille du modèle n'est pas communiquée. Sa mise à disposition en téléchargement est annoncée pour les prochaines semaines."
+    ],
+    "r": "Le chinois Moonshot mise sur le prix avec ce nouveau modèle.",
+    "s": "next",
+    "t": "Kimi K3.2 Flash : une IA moins puissante, mais bien moins chère",
+    "u": "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/",
+    "v": 929
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T16:32:08Z",
+    "k": 101,
+    "p": [
+     "Le programme vise les mots de passe et sessions des navigateurs, les portefeuilles de cryptomonnaies et les comptes Steam et Roblox.",
+     "Le système de contrôle de Vercel n'avait rien détecté. Le nombre de victimes n'est pas connu et les téléchargements affichés semblent gonflés.",
+     "En cas d'installation : isoler la machine, changer ses mots de passe, fermer les sessions et renouveler ses clés d'accès."
+    ],
+    "r": "Placées en tête du classement de skills.sh, elles installaient un voleur de données sous Windows.",
+    "s": "bleeping",
+    "t": "9 100 extensions piégées pour agents IA retirées par Vercel",
+    "u": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "v": 334
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T16:40:49Z",
+    "p": [
+     "Identités, coordonnées, numéros de série et vols déclarés peuvent être concernés.",
+     "L'inscription est obligatoire dès 250 grammes ou si le drone a une caméra. Le nombre de personnes touchées n'est pas précisé.",
+     "Le site est coupé par précaution et la CNIL est prévenue. Il faut se méfier des messages qui réclament des informations confidentielles."
+    ],
+    "r": "Des données personnelles d'utilisateurs de drones ont été extraites du site de l'aviation civile.",
+    "s": "next",
+    "t": "Drones : le portail officiel AlphaTango piraté",
+    "u": "https://next.ink/brief-article/alphatango-le-portail-officiel-des-utilisateurs-de-drones-est-victime-dune-cyberattaque/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-22T10:06:00Z",
+    "p": [
+     "Une licence serait exigée pour livrer des puces d'IA avancées à des entités de pays jugés préoccupants, ou contrôlées depuis ces pays.",
+     "Le fabricant néerlandais de machines ASML réalise environ 20 % de ses ventes en Chine.",
+     "Pékin annonce des mesures de riposte. La signature est attendue sous dix jours, mais la Maison-Blanche n'a pas pris position."
+    ],
+    "r": "Le Congrès a adopté le texte, qui attend encore la signature de Donald Trump.",
+    "s": "next",
+    "t": "Puces : la loi américaine sur l'exportation inquiète ASML et l'Europe",
+    "u": "https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-23T09:34:17Z",
+    "p": [
+     "La faille porte le numéro CVE-2026-138442. ServiceNow parle d'une exploitation limitée avant le correctif.",
+     "Les instances hébergées par l'éditeur ont reçu la correction. Les clients qui hébergent eux-mêmes le logiciel doivent l'installer rapidement.",
+     "Ni le nombre de victimes ni l'identité des attaquants ne sont connus."
+    ],
+    "r": "Elle permettrait d'exécuter du code à distance, sans compte, sur la plateforme IA de l'éditeur.",
+    "s": "bleeping",
+    "t": "ServiceNow : une faille critique déjà exploitée",
+    "u": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T11:13:00Z",
+    "p": [
+     "Plusieurs outils sont cités, dont Artex, Cairn et PentAGI.",
+     "Les délais se réduisent : la faille NemesIIS a été visée environ 12 heures après la sortie du correctif.",
+     "Deux signaux doivent alerter : des mots de passe testés en masse sur de nombreux comptes et des rafales d'actions très rapprochées."
+    ],
+    "r": "Le C4 publie ses recommandations face aux outils d'attaque automatisés.",
+    "s": "next",
+    "t": "Attaques par essaims d'agents IA : six mesures de base",
+    "u": "https://next.ink/275216/les-mesures-elementaires-pour-se-parer-des-cyberattaques-dessaims-dagents-ia/"
+   },
+   {
+    "c": "business",
+    "d": "2026-12-22T08:09:00Z",
+    "p": [
+     "Google évoque une erreur éditoriale et continue de défendre un trafic stable vers les sites.",
+     "Ses revenus publicitaires liés à la recherche ont augmenté de 12 % au troisième trimestre, à 63 milliards de dollars."
+    ],
+    "r": "Un billet de Google Cloud admettait une forte baisse des clics vers les sites, avant d'être supprimé.",
+    "s": "next",
+    "t": "Google se contredit sur l'effet de ses résumés IA",
+    "u": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-22T15:59:00Z",
+    "p": [
+     "Sont visés le nouveau calcul des quotas de Gemini et la limitation des heures de jeu en streaming sur Xbox.",
+     "C'est la première utilisation d'un article du code de la consommation italien sur la modification des services numériques.",
+     "Aucune infraction n'est établie à ce stade."
+    ],
+    "r": "L'autorité de la concurrence examine des changements imposés aux clients de Gemini et du Game Pass.",
+    "s": "next",
+    "t": "Abonnements modifiés : l'Italie enquête sur Google et Microsoft",
+    "u": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/"
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-22T14:19:00Z",
+    "p": [
+     "Les échanges sont chiffrés et l'utilisateur peut les suivre en direct.",
+     "L'agent doit demander l'accord avant de transmettre une information hors de son périmètre.",
+     "Meta ne dit pas si ces conversations serviront à la publicité."
+    ],
+    "r": "Les assistants de plusieurs personnes peuvent se connecter pour organiser une famille ou un projet.",
+    "s": "next",
+    "t": "Muse Network : les agents IA de Meta se parlent entre eux",
+    "u": "https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-22T13:33:18Z",
+    "p": [
+     "L'Inde est le premier marché de WhatsApp, avec plus de 500 millions d'utilisateurs.",
+     "En Europe, la Commission a déjà imposé en juin, à titre provisoire, un accès gratuit pour les assistants rivaux.",
+     "L'autorité indienne a seulement accusé réception de la plainte. Aucune décision n'est prise."
+    ],
+    "r": "Une association veut le bloquer tant que les IA concurrentes sont exclues de la messagerie.",
+    "s": "techcrunch",
+    "t": "WhatsApp : une plainte en Inde contre l'assistant Muse",
+    "u": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-22T12:37:00Z",
+    "p": [
+     "Le patron, Tim Sweeney, la justifie par la présence d'œuvres de tiers dans le jeu, comme celles de Disney et de Marvel.",
+     "Les contenus vendus sur Fab et sur l'Epic Games Store ont leurs propres réglages.",
+     "La légalité de l'entraînement des IA sur des œuvres protégées n'est pas tranchée aux États-Unis."
+    ],
+    "r": "La clause reconduite s'appliquera à partir du 21 janvier 2027.",
+    "s": "next",
+    "t": "Fortnite : Epic Games maintient l'interdiction d'entraîner des IA",
+    "u": "https://next.ink/275123/epic-games-sexplique-sur-linterdiction-dentrainer-des-ia-sur-fortnite/"
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-22T15:00:00Z",
+    "p": [
+     "Les deux entreprises ont annoncé le 5 décembre des faiblesses dans une forme de chiffrement à courbe elliptique, puis restreint l'accès trois jours plus tard.",
+     "Près de 300 cryptographes demandent un retour en arrière. Ils craignent un frein à la recherche publique.",
+     "Le risque concret serait faible : selon un expert, exploiter ces failles coûterait des centaines de millions de dollars."
+    ],
+    "r": "OpenAI et Anthropic réservent leurs outils d'analyse du chiffrement à un cercle restreint.",
+    "s": "techcrunch",
+    "t": "Chiffrement : des chercheurs dénoncent les limites imposées par les labos d'IA",
+    "u": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-23T09:00:00Z",
+    "p": [
+     "L'attaque a commencé le 5 décembre. Le service HCP Terraform a été suspendu le 9, puis rétabli le 15.",
+     "Aucun code malveillant n'a été trouvé dans les versions publiées. Le point d'entrée des pirates n'est pas expliqué.",
+     "Il est conseillé de figer les versions utilisées, de suspendre les mises à jour automatiques et de vérifier chaque nouvelle version."
+    ],
+    "r": "Des comptes automatisés compromis ont servi à attaquer douze dépôts de code.",
+    "s": "infoq",
+    "t": "HashiCorp : des clés de signature exposées après un vol d'identifiants",
+    "u": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-23T13:54:39Z",
+    "p": [
+     "Pseudos, e-mails, mots de passe hachés et historiques d'achats sont concernés. Des adresses et des numéros de carte partiels pourraient l'être aussi.",
+     "La plateforme a désactivé les anciens mots de passe d'environ 43 000 comptes, sans donner le total des personnes touchées.",
+     "Un ancien mot de passe encore utilisé ailleurs doit être changé."
+    ],
+    "r": "La fuite touche surtout les comptes et achats antérieurs à avril 2015.",
+    "s": "bleeping",
+    "t": "itch.io : d'anciens comptes de joueurs volés",
+    "u": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T22:32:06Z",
+    "p": [
+     "Noms, coordonnées, dates de naissance et numéros de police peuvent être concernés. Certaines réponses libres pourraient contenir des informations de santé.",
+     "Les données bancaires et les numéros d'identité nationaux seraient épargnés.",
+     "Il s'agit d'un maximum : l'enquête continue et aucun usage frauduleux n'a été repéré."
+    ],
+    "r": "L'intrusion a touché le prestataire qui gère les enquêtes clients de l'assureur japonais.",
+    "s": "bleeping",
+    "t": "Assurance : jusqu'à 27,6 millions de dossiers exposés chez Sompo",
+    "u": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T21:25:12Z",
+    "p": [
+     "Les intrus ont utilisé des identifiants volés et des codes d'accès temporaires pour passer la double authentification.",
+     "Ils visaient 62 environnements clients gérés par 53 partenaires. Plusieurs ont été atteints.",
+     "Aucun vol de données n'est prouvé, mais des accès cachés pourraient subsister. Les partenaires doivent vérifier leurs comptes administrateurs."
+    ],
+    "r": "Le distributeur australien gère les environnements cloud de nombreuses entreprises.",
+    "s": "bleeping",
+    "t": "Dicker Data : des pirates remontent jusqu'aux clients Microsoft",
+    "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T18:50:58Z",
+    "p": [
+     "Elle comptait plus de 500 vendeurs et 11 000 clients, pour environ 600 000 euros de ventes.",
+     "Selon les enquêteurs, des agents IA auraient écrit et amélioré une partie du code.",
+     "L'opérateur aurait disparu avec l'argent des clients en septembre. Ces éléments sont provisoires et aucune arrestation n'est confirmée."
+    ],
+    "r": "La plateforme Prime Market aurait fonctionné 18 mois sur le darknet.",
+    "s": "bleeping",
+    "t": "Allemagne : un adolescent soupçonné d'un marché de drogue conçu avec l'IA",
+    "u": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
+   },
+   {
+    "c": "materiel",
+    "d": "2026-12-21T21:31:09Z",
+    "p": [
+     "Il n'a ni vitres électriques ni écran central, et sa carrosserie n'est pas peinte. Il utilise environ 800 pièces.",
+     "L'usine de l'Indiana vise une cadence de 150 000 véhicules par an d'ici la fin de 2027.",
+     "L'entreprise n'a pas précisé son rythme actuel ni l'état des livraisons."
+    ],
+    "r": "Le modèle de base est vendu à partir de 24 950 dollars aux États-Unis.",
+    "s": "techcrunch",
+    "t": "Slate lance la production de son pick-up électrique dépouillé",
+    "u": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-22T14:00:01Z",
+    "p": [
+     "Avec les modèles de type Mamba, le coût augmente au même rythme que la longueur du texte. Il grimpe bien plus vite avec les modèles classiques.",
+     "AI21, IBM et Nvidia ont déjà publié des modèles qui mélangent les deux approches.",
+     "Le point faible : ils retrouvent moins bien un détail précis dans un long texte."
+    ],
+    "r": "Les réseaux récurrents reviennent, sous une forme modernisée, pour réduire les calculs.",
+    "s": "ieee",
+    "t": "Et si l'avenir de l'IA passait par une vieille idée ?",
+    "u": "https://spectrum.ieee.org/recurrent-neural-network"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-23T07:21:00Z",
+    "p": [
+     "La version courante est prévue en avril 2027 et la version à support long en octobre 2027. Ces dates peuvent changer.",
+     "Le format d'échange de données de v8.serialize() et structuredClone() évolue : les anciennes versions ne sauront pas le lire.",
+     "Cette préversion n'est pas destinée à la production, où Node.js 26 reste conseillé."
+    ],
+    "r": "Le projet ne publiera plus qu'une seule version majeure par an.",
+    "s": "infoq",
+    "t": "Node.js 27 : première version de test au nouveau rythme annuel",
+    "u": "https://www.infoq.com/news/2026/12/node-27-alpha/"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-23T12:12:00Z",
+    "p": [
+     "Dans une étude portant sur 1 053 testeurs, 14 % des humains ont repéré une commande dangereuse, contre 89 % pour le mode automatique.",
+     "Après trois blocages de suite, ou vingt au total, le développeur reprend la main.",
+     "Le système ne garantit rien. Des interdictions fixes et un environnement isolé restent nécessaires, et les anciennes autorisations sont à vérifier."
+    ],
+    "r": "Les conseils d'Anthropic portent désormais sur les garde-fous plutôt que sur la rédaction des consignes.",
+    "s": "infoq",
+    "t": "Claude Code : le contrôle automatique remplace la validation manuelle",
+    "u": "https://www.infoq.com/news/2026/12/claude-code-playbook/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T20:50:00Z",
+    "p": [
+     "Il envoie une alerte et propose une règle de blocage, testée sur les sept jours précédents. Par défaut, il ne bloque rien.",
+     "Lors des 65 premières heures, il a émis 30 alertes sur 17 sites ou domaines.",
+     "La bêta est fermée et réservée aux grandes entreprises clientes. Les résultats viennent de Cloudflare."
+    ],
+    "r": "L'outil compare le trafic d'un site à ses habitudes, toutes les dix minutes environ.",
+    "s": "cloudflare",
+    "t": "Cloudflare teste un pare-feu web qui repère seul les attaques",
+    "u": "https://blog.cloudflare.com/autonomous-waf/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T17:10:00Z",
+    "p": [
+     "Les pirates visent souvent les sites de test et les domaines oubliés, moins bien protégés.",
+     "Dans un cas, un seul jeton en lecture seule a permis de copier plus de 28 Go en dix heures environ.",
+     "L'entreprise conseille de bloquer plutôt que de seulement journaliser, et de limiter le trafic par jeton ou par session. Elle vend elle-même ces protections."
+    ],
+    "r": "Les appels à l'aide auraient augmenté de 3 000 % depuis le 1er décembre.",
+    "s": "cloudflare",
+    "t": "Attaques dopées à l'IA : les leçons des équipes d'urgence de Cloudflare",
+    "u": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+   }
+  ],
+  "indisponibles": [],
+  "jour": "2026-12-24",
+  "maj": "2026-12-24T05:48:14Z",
+  "une": [
+   "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/",
+   "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "https://next.ink/brief-article/alphatango-le-portail-officiel-des-utilisateurs-de-drones-est-victime-dune-cyberattaque/",
+   "https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/"
+  ]
+ },
+ {
+  "articles": [
+   {
+    "c": "ia",
+    "d": "2026-12-21T18:05:00Z",
+    "k": 423,
+    "p": [
+     "OpenAI annonce de bons résultats en programmation de puces, en simulation et en pilotage de robots.",
+     "AMD, Shopify et Epic Games font partie des premiers partenaires.",
+     "Les prix et le partage de la propriété intellectuelle restent flous. Des évaluateurs indépendants n'auraient pas pu tester la fiabilité de son comportement."
+    ],
+    "r": "Le programme Voyager ouvre ce modèle encore inédit à des entreprises et à des organismes de recherche.",
+    "s": "techcrunch",
+    "t": "OpenAI cherche des partenaires pour tester GPT-Ada",
+    "u": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "v": 641
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-21T14:25:08Z",
+    "k": 178,
+    "p": [
+     "L'option est activée d'office pour les nouveaux utilisateurs, mais pas pour les anciens.",
+     "La collecte doit commencer le 31 mars 2027.",
+     "Meta dit exclure les sujets très personnels, comme la religion ou l'orientation sexuelle. La liste des intérêts peut être consultée et modifiée dans les réglages."
+    ],
+    "r": "Un connecteur transmet à Instagram et Facebook les centres d'intérêt repérés par l'assistant IA.",
+    "s": "next",
+    "t": "Meta veut cibler ses publicités grâce aux échanges avec Muse",
+    "u": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/",
+    "v": 501
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T06:46:00Z",
+    "p": [
+     "La faille exploitée (CVE-2026-145459) touche la sauvegarde sur iOS et iPadOS. Apple parle d'attaques très élaborées contre des personnes précises.",
+     "Le Relais privé d'iCloud+ laissait de nouveau fuiter l'adresse IP, un défaut pourtant réglé en août.",
+     "Une autre faille, signalée en juillet et permettant à une application de sortir de son espace isolé, n'est toujours pas corrigée."
+    ],
+    "r": "Apple corrige une faille déjà exploitée et une fuite d'adresse IP réapparue après un premier correctif.",
+    "s": "next",
+    "t": "iPhone, iPad, Mac : installez la version 27.3.1",
+    "u": "https://next.ink/brief-article/apple-corrige-une-faille-de-securite-deja-corrigee-en-aout/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T09:05:19Z",
+    "p": [
+     "L'estimation de novembre était de 133 millions d'euros.",
+     "Le pirate serait passé par la plateforme d'un prestataire, puis par des virements instantanés convertis en cryptomonnaies.",
+     "Les avoirs des clients seraient intacts. Les neuf suspects sont de jeunes adultes, poursuivis notamment pour blanchiment en bande organisée."
+    ],
+    "r": "Le montant du vol est nettement revu à la hausse par le parquet.",
+    "s": "next",
+    "t": "Piratage d'Arkéa : neuf mises en examen, 220 millions d'euros volés",
+    "u": "https://next.ink/brief-article/cyberattaque-darkea-9-personnes-mises-en-examen-un-vol-reevalue-a-220-millions-deuros/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T23:00:16Z",
+    "p": [
+     "Noms, e-mails, dates de naissance, poids, taille et objectifs alimentaires ont pu être consultés.",
+     "Les mots de passe, numéros complets de carte et comptes bancaires ne sont pas concernés.",
+     "L'intrusion date du 15 novembre. Il faut se méfier des messages non sollicités, et reconnecter son compte Polar s'il était lié."
+    ],
+    "r": "L'application de suivi des calories a subi une intrusion dans son outil d'analyse interne.",
+    "s": "bleeping",
+    "t": "Yazio : les données de 26,5 millions d'utilisateurs exposées",
+    "u": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+   },
+   {
+    "c": "business",
+    "d": "2026-12-21T07:38:00Z",
+    "p": [
+     "Sans connexion à un compte, la recherche sur ordinateur s'arrête à 30 résultats.",
+     "Dès le 1er février 2027, l'accès aux données Workspace passera par les outils de Google, avec un quota gratuit de 5 000 requêtes par jour.",
+     "L'envoi depuis une adresse tierce dans Gmail est finalement conservé."
+    ],
+    "r": "De nouvelles règles touchent les internautes non connectés et les assistants IA concurrents de Gemini.",
+    "s": "next",
+    "t": "Google limite sa recherche et l'accès aux données Workspace",
+    "u": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-22T07:06:00Z",
+    "p": [
+     "L'amende serait plafonnée à 30 % du chiffre d'affaires annuel moyen des trois dernières années.",
+     "L'entreprise pourrait aussi devoir suivre un programme de mise en conformité de trois ans au plus.",
+     "Seules les personnes morales sont visées. Le texte est déposé, pas adopté."
+    ],
+    "r": "Une proposition de loi sénatoriale veut leur permettre de solder une affaire sans procès classique.",
+    "s": "next",
+    "t": "Cybercriminalité : vers des accords négociés pour les entreprises ?",
+    "u": "https://next.ink/275128/une-proposition-de-loi-propose-detendre-le-plaider-coupable-a-la-cybercriminalite/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T09:01:11Z",
+    "r": "La justice américaine leur reproche un rôle dans le groupe d'extorsion ShinyHunters et dans ce forum de pirates.",
+    "s": "bleeping",
+    "t": "BreachForums : deux Français inculpés aux États-Unis",
+    "u": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-22T11:11:31Z",
+    "r": "L'attaque, menée à l'aide de l'IA, a d'abord touché un centre de données de la région de Washington.",
+    "s": "bleeping",
+    "t": "Ivanti coupe ses services cloud de gestion informatique après une attaque",
+    "u": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T15:26:55Z",
+    "p": [
+     "Noms, dates de naissance, numéros de pièce d'identité et liens vers des photos ou selfies sont concernés.",
+     "Le total n'est pas connu. Le Texas compte à lui seul 17 382 personnes touchées.",
+     "Coinbase affirme que ses propres systèmes et les mots de passe sont épargnés. Le risque principal est l'usurpation d'identité."
+    ],
+    "r": "Le piratage du vérificateur d'identité AU10TIX touche une partie des clients de la plateforme.",
+    "s": "bleeping",
+    "t": "Coinbase : des pièces d'identité exposées chez un prestataire",
+    "u": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T12:56:24Z",
+    "r": "Des e-mails et d'autres informations personnelles ont été volés, selon le site Have I Been Pwned.",
+    "s": "bleeping",
+    "t": "Nestlé : plus d'un million de comptes dans une fuite de données",
+    "u": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+   },
+   {
+    "c": "cyber",
+    "d": "2026-12-21T19:02:59Z",
+    "p": [
+     "Les intrus entrent surtout avec des identifiants ou des jetons volés.",
+     "Des agents IA créent ensuite des comptes cachés et réinitialisent les accès de comptes sensibles.",
+     "Un lien avec les intérêts chinois est évoqué, mais Okta reste prudent. Aucun nombre de victimes n'est donné."
+    ],
+    "r": "Okta décrit une campagne qui vise aussi des agences fédérales et des médias.",
+    "s": "bleeping",
+    "t": "Des agents IA utilisés pour attaquer les fabricants de puces américains",
+    "u": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-22T16:36:00Z",
+    "p": [
+     "La plainte vise l'entreprise et son patron. Elle juge trompeuses les promesses sur les contrôles parentaux.",
+     "Les discussions écrites seraient peu filtrées par endroits, et les échanges vocaux pas du tout.",
+     "Roblox conteste et met en avant sa vérification de l'âge avant l'accès aux discussions."
+    ],
+    "r": "Le régulateur du commerce et deux États l'accusent d'avoir trompé les parents.",
+    "s": "techcrunch",
+    "t": "Roblox poursuivi aux États-Unis sur la protection des enfants",
+    "u": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-20T21:05:00Z",
+    "p": [
+     "Les puces d'IA les plus avancées ne pourraient plus y être exportées. Les ventes de machines de fabrication seraient aussi restreintes.",
+     "Les entreprises devraient savoir où se trouvent leurs puces avancées.",
+     "Le vote a été unanime, mais la Chambre des représentants doit encore se prononcer."
+    ],
+    "r": "Le texte vise notamment la Chine et l'Iran.",
+    "s": "techcrunch",
+    "t": "Puces IA : le Sénat américain durcit les règles d'exportation",
+    "u": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-21T14:56:00Z",
+    "p": [
+     "La première concernait environ 73 millions de clients actuels ou anciens.",
+     "La seconde portait sur les relevés d'appels et de SMS de presque tous les clients.",
+     "L'opérateur s'engage à renforcer sa sécurité."
+    ],
+    "r": "L'accord conclu avec 43 États américains porte sur deux affaires de 2024.",
+    "s": "techcrunch",
+    "t": "AT&T paiera 59 millions de dollars après deux fuites de données",
+    "u": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+   },
+   {
+    "c": "business",
+    "d": "2026-12-22T17:21:00Z",
+    "p": [
+     "Aucun service commercial de ce type n'existe encore dans la ville, et les premiers permis ne sont pas délivrés.",
+     "La taille de la flotte londonienne n'est pas précisée.",
+     "Uber vise 15 villes de plus d'ici 2030, dont Madrid et Zurich."
+    ],
+    "r": "La cartographie et les essais doivent commencer avec des véhicules attendus dans les prochaines semaines.",
+    "s": "techcrunch",
+    "t": "Uber et WeRide préparent des taxis autonomes à Londres",
+    "u": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+   },
+   {
+    "c": "ia",
+    "d": "2026-12-21T18:13:00Z",
+    "r": "Neel Nanda, spécialiste du fonctionnement interne des modèles, appelle les États à intervenir.",
+    "s": "techcrunch",
+    "t": "Un chercheur de Google DeepMind démissionne et demande de ralentir l'IA",
+    "u": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+   },
+   {
+    "c": "science",
+    "d": "2026-12-21T16:25:56Z",
+    "p": [
+     "L'hypothèse du temps exponentiel, formulée à la fin des années 1990, servait à estimer la difficulté de nombreux autres calculs.",
+     "Des chercheurs s'en servent déjà pour accélérer certains problèmes liés à la cryptographie, dont la factorisation.",
+     "La grande question « P = NP ? » reste ouverte. L'article ne précise pas si les résultats ont été formellement vérifiés."
+    ],
+    "r": "OpenAI et Anthropic ont présenté des méthodes plus rapides que prévu pour un problème réputé très difficile, 3SAT.",
+    "s": "quanta",
+    "t": "Une hypothèse centrale de l'informatique renversée par l'IA",
+    "u": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+   },
+   {
+    "c": "science",
+    "d": "2026-12-22T10:00:00Z",
+    "p": [
+     "Dans une enquête de 2025, 75 % des doctorants disaient gagner en efficacité. Mais 65 % craignaient un recul de l'esprit critique.",
+     "Selon une étude, les scientifiques qui utilisent l'IA collaborent 22 % de moins et explorent des sujets un peu moins variés.",
+     "L'éditeur PLOS a refusé 94 % des articles fondés sur des données de santé publique dans le mois suivant une nouvelle règle, contre 40 % avant."
+    ],
+    "r": "Le MIT Technology Review fait le point sur cinq grandes questions.",
+    "s": "mittr",
+    "t": "L'IA fait gagner du temps aux chercheurs, mais réduit leur horizon",
+    "u": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-22T08:23:00Z",
+    "p": [
+     "La sélection de texte, la recherche dans la page, la traduction et l'accessibilité continuent de fonctionner.",
+     "Edge 157 en profite aussi. Firefox et Safari ne le proposent pas encore.",
+     "Mozilla craint que la fonction aide à pister les internautes. Les contenus venant d'autres sites sont exclus."
+    ],
+    "r": "Les pages peuvent intégrer de vrais éléments web dans des scènes 2D ou 3D.",
+    "s": "infoq",
+    "t": "Chrome 157 affiche du HTML interactif dans un canvas",
+    "u": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-22T14:14:00Z",
+    "p": [
+     "Les annulations sont passées de 4,9 à 1,6 pour 1 000 modifications entre juin et octobre.",
+     "L'attente médiane d'une validation sur claude.ai est tombée de cinq à deux heures.",
+     "La facturation, la sécurité et les données des utilisateurs exigent toujours un humain. Ces chiffres viennent de l'entreprise elle-même."
+    ],
+    "r": "Un outil encore en bêta décide si une modification demande zéro, un ou deux relecteurs.",
+    "s": "infoq",
+    "t": "Chez Anthropic, un tiers du code passe sans relecture humaine",
+    "u": "https://www.infoq.com/news/2026/12/ai-code-review/"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-22T09:00:00Z",
+    "p": [
+     "Chaque environnement traite jusqu'à 16 requêtes à la fois, au lieu d'une seule.",
+     "Toute la flotte est facturée, même inactive : le gain était presque nul tant qu'elle restait peu utilisée.",
+     "Lambda classique reste préférable pour les pics soudains. La transition a demandé des mois de travail."
+    ],
+    "r": "L'entreprise a déplacé l'essentiel de ses calculs vers des instances gérées.",
+    "s": "infoq",
+    "t": "Honeycomb réduit ses coûts AWS Lambda jusqu'à 56 %",
+    "u": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/"
+   },
+   {
+    "c": "dev",
+    "d": "2026-12-21T14:00:00Z",
+    "p": [
+     "Les compteurs de plus de 340 centres de données sont réunis en un seul total.",
+     "La fonction est en accès anticipé. Les règles fondées sur l'adresse IP n'en bénéficient pas.",
+     "Si la coordination mondiale ralentit ou tombe, chaque centre applique de nouveau sa propre limite."
+    ],
+    "r": "Une limite de trafic peut désormais s'appliquer à l'ensemble de son réseau.",
+    "s": "cloudflare",
+    "t": "Cloudflare compte les requêtes abusives à l'échelle mondiale",
+    "u": "https://blog.cloudflare.com/global-rate-limiting/"
+   },
+   {
+    "c": "droit",
+    "d": "2026-12-21T08:02:00Z",
+    "p": [
+     "La justice mauricienne avait levé la tutelle le 14 décembre et validé le conseil d'administration élu.",
+     "La mesure reste en place jusqu'à la décision de la cour d'appel.",
+     "Une quarantaine d'affaires judiciaires sont toujours en cours. Un nouveau directeur général doit arriver le 1er janvier 2027."
+    ],
+    "r": "Un appel de la société Cloud Innovation suspend le retour à une gestion normale.",
+    "s": "next",
+    "t": "Adresses IP en Afrique : l'Afrinic de nouveau sous tutelle",
+    "u": "https://next.ink/brief-article/lafrinic-nest-plus-sous-tutelle/"
+   }
+  ],
+  "indisponibles": [],
+  "jour": "2026-12-23",
+  "maj": "2026-12-23T05:48:11Z",
+  "une": [
+   "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/",
+   "https://next.ink/brief-article/apple-corrige-une-faille-de-securite-deja-corrigee-en-aout/",
+   "https://next.ink/brief-article/cyberattaque-darkea-9-personnes-mises-en-examen-un-vol-reevalue-a-220-millions-deuros/",
+   "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+  ]
+ },
+ {
+  "articles": [
+   {
     "c": "ia",
     "d": "2026-12-21T19:30:00Z",
     "k": 1283,
